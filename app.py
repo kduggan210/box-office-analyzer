@@ -1917,6 +1917,7 @@ def home():
     }
 
     sort_column = valid_columns.get(sort, "m.release_year")
+    order = "asc" if order == "asc" else "desc"
 
     def get_next_order(col):
         if col == sort:
