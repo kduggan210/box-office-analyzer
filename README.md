@@ -81,3 +81,5 @@ I took a machine learning course after finishing this project. Looking back with
 
 - [TMDB](https://www.themoviedb.org/) for titles, cast, crew and genres. This product uses the TMDB API but is not endorsed or certified by TMDB.
 - [Box Office Mojo](https://www.boxofficemojo.com/) for grosses, opening weekends and distributors.
+
+The code is MIT licensed. Film data comes from Box Office Mojo and TMDB and remains subject to their terms.
